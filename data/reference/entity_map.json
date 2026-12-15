@@ -28,6 +28,6 @@
   "reporting_persons": [
     "Leopold Aschenbrenner"
   ],
-  "last_resolved": "2026-12-07T19:33:40Z",
+  "last_resolved": "2026-12-15T01:43:44Z",
   "note": "Run with extra_ciks populated in config.yaml to expand the graph."
 }
